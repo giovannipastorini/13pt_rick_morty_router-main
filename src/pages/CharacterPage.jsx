@@ -1,5 +1,8 @@
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom"
+import CharacterCard from "../components/CharacterCard";
+
+
 export default function CharacterPage() {
   const { id } = useParams();
   console.log(id);
@@ -31,13 +34,19 @@ export default function CharacterPage() {
 
 
   return (
-    <div className="card col-5 mx-auto my-5">
-      <img src={character?.image} className="card-img-top" alt={character?.name} />
-      <div className="card-body">
-        <h5 className="card-title">{character?.name}</h5>
-        <p className="card-text">{character?.species}</p>
+    <>
+      {/* <div className="card col-5 mx-auto my-5">
+        <img src={character?.image} className="card-img-top" alt={character?.name} />
+        <div className="card-body">
+          <h5 className="card-title">{character?.name}</h5>
+          <p className="card-text">{character?.species}</p>
+        </div>
+      </div> */}
+      <div className="col-4 mx-auto my-5">
+        <CharacterCard character={character}/>
       </div>
-    </div>
-  )
+    
+    </>
+    )
 
 }
