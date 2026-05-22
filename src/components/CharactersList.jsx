@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom"
+
 import CharacterCard from "./CharacterCard"
 
 export default function CharactersList({characters}){

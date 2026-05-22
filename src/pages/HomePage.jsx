@@ -2,19 +2,19 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import CharactersList from "../components/CharactersList";
 
-export default function HomePage() {
+export default function HomePage({characters, fetchCharacters}) {
 
   const api_url = 'https://rickandmortyapi.com/api/character';
-  const [characters, setCharacters] = useState([]);
+  //const [characters, setCharacters] = useState([]);
 
 
-  function fetchCharacters(url){
+  /* function fetchCharacters(url){
 
     fetch(url)
     .then(res => res.json())
     .then(data => setCharacters(data.results))
     .catch(err => console.error(err));
-  }
+  } */
 
   useEffect(() => {
     fetchCharacters(api_url);
