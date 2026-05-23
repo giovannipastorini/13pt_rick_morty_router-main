@@ -11,6 +11,8 @@ import AdminHomePage from "./pages/AdminHomePage"
 
 import GlobalContext from "./contexts/GlobalContext"
 
+
+
 import { useState } from "react"
 
 function App() {
@@ -42,6 +44,7 @@ function App() {
   return (
     <>
       <GlobalContext.Provider value={{favourites, setFavourites, isFavourites, addFavourite, toggleFavourite}}>
+      {/* <CountProvider> */} 
 
         <BrowserRouter>
           <Routes>
@@ -63,6 +66,7 @@ function App() {
           </Routes>
         </BrowserRouter>
       </GlobalContext.Provider>
+      {/* </CountProvider> */}
     </>
   )
 }
